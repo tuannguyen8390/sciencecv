@@ -47,7 +47,7 @@ All settings are in `cv.yaml`.
 
 | Key | What it controls |
 |---|---|
-| `name` | Required. Name in the header. Also links to `site`. |
+| `name` | Required. Name in the header. Links to `site` when one is given. |
 | `site` | Optional. Web address the name links to. Leave the key out if you have no website (the name then prints without a link). |
 | `email` | Optional. Email in the header (becomes a mailto link). Leave the key out to hide it. |
 | `phone` | Optional. Phone in the header. Leave the key out to hide it. Quote it if it starts with `+`. |
