@@ -1,0 +1,32 @@
+name: Build CV
+on:
+  push:
+    branches: [main, master]
+    paths: [cv.yaml, publication.bib, template.typ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cv
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: typst-community/setup-typst@48aeee7543d37f01afd1ffb27307dc277387ba13 # v4
+        with:
+          typst-version: 0.15.1
+      - run: bash tests/check.sh
+      - run: typst compile template.typ cv.pdf
+      - name: Commit the PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cv.pdf
+          git diff --cached --quiet || git commit -m "Build cv.pdf"
+          git pull --rebase
+          git push

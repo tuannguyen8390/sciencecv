@@ -1,0 +1,4 @@
+.superpowers/
+tests/private-patterns.txt
+*.png
+!docs/example.png

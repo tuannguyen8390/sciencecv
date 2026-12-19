@@ -1,0 +1,121 @@
+# sciencecv: your content and settings. Edit this file; leave template.typ alone.
+# name, site, email and phone are plain strings. Text elsewhere is Typst markup: *bold*, _italic_
+# and links work, and a literal $, # or @ needs a backslash (\$, \#, \@).
+# site, email and phone are optional: delete the line to leave it off the CV (the PDF may be public).
+
+name: Tuan Viet Nguyen
+site: https://drkangabu.netlify.app/
+email: your.name@example.com
+phone: "+61 400 000 000"
+affiliation: Agriculture Victoria Research
+
+# Author name as it prints in the reference list, e.g. "T. V. Nguyen". It is shown in bold.
+highlight_name: "T. V. Nguyen"
+
+# short: headings only. full: also show the bullets under each role.
+variant: full
+
+# Sections to show, in this order. Also available: summary, projects, funding, references.
+sections: [education, experience, publications, conferences, awards, skills]
+
+education:
+  - org: University of the Sunshine Coast
+    place: QLD, Australia
+    role: Doctor of Philosophy (PhD); Comparative Genomics
+    dates: Feb. 2016 – Aug. 2019
+  - org: Queensland University of Technology
+    place: QLD, Australia
+    role: Master of Applied Science (MAppSc); Molecular Genetics
+    dates: May 2013 – May 2015
+  - org: International University, Ho Chi Minh National University
+    place: HCMC, Vietnam
+    role: Bachelor of Science (BSc); Aquaculture Biotechnology
+    dates: 2008 – 2012
+
+experience:
+  - org: Agriculture Victoria Research
+    place: VIC, Australia
+    role: Research Scientist in Computational Biology
+    dates: Apr. 2020 – Now
+    bullets:
+      - Application of long-read sequencing (Oxford Nanopore) in dairy cattle
+      - Reproducible, scalable pipelines for genomics data (genotyping, phasing, imputation, GWAS, RNAseq)
+      - Maintaining coding and data integrity; troubleshooting and bug-fixing pipelines
+      - Supporting researchers and PhD students with dry-lab tasks
+      - Data processing, analysis, figures and reports for project stakeholders
+  - org: University of the Sunshine Coast
+    place: QLD, Australia
+    role: Postdoctoral Researcher
+    dates: Aug. 2019 – Dec. 2019
+    bullets:
+      - RNA-seq studies in crustacean research
+      - Scientific consultation for next-generation sequencing experiments
+  - org: University of the Sunshine Coast
+    place: QLD, Australia
+    role: Research Assistant | Teaching Assistant
+    dates: Aug. 2015 – Aug. 2019
+    bullets:
+      - Co-taught undergraduate courses
+      - Assisted researchers with bioinformatics tasks
+  - org: Queensland University of Technology
+    place: QLD, Australia
+    role: Research Assistant | Teaching Assistant
+    dates: Feb. 2014 – Jul. 2015
+  - org: International University, Ho Chi Minh National University
+    place: HCMC, Vietnam
+    role: Research Assistant
+    dates: Feb. 2012 – Mar. 2013
+
+conferences:
+  - name: Australasian Genomic Technologies Association (AGTA 2025)
+    place: Sydney, Australia
+    date: Oct 2025
+    role: Invited Speaker
+  - name: AAABG 2025
+    place: Queenstown, New Zealand
+    date: Jun 2025
+    role: Invited Speaker
+  - name: Plant and Animal Genome conference (PAG 2025)
+    place: San Diego, USA
+    date: Jan 2025
+    role: Invited Speaker
+  - name: XXIIIrd International Congress of Genetics (ICG 2023)
+    place: Melbourne, Australia
+    date: Jul 2023
+    role: Poster
+  - name: Plant and Animal Genome conference (PAG 2023)
+    place: San Diego, USA
+    date: Jan 2023
+    role: Invited Presenter
+  - name: Introduction to RNA-sequencing
+    place: Ho Chi Minh City, Vietnam
+    date: Mar 2019
+    role: Course coordinator
+
+awards:
+  - 3 Minute Thesis winner, USC School of Science and Engineering, 2019
+  - Best HDR presentation, USC Faculty of Science, Health, Education and Engineering Research Day, 2016
+  - University of the Sunshine Coast International Research Scholarship (USCIRS), 2016
+
+skills:
+  - label: Molecular biology
+    text: DNA/RNA/protein extraction, PCR, qRT-PCR, next-generation sequencing (WGS, RNAseq)
+  - label: Bioinformatics
+    text: QC, assembly, mapping, variant analysis, differential expression, imputation, GWAS
+  - label: Coding
+    text: Unix shell, R, Python, RMarkdown, Nextflow, Git, Docker
+
+# Optional sections (switch on by adding them to `sections` above):
+summary: Computational biologist working on livestock genomics, with a focus on long-read sequencing and reproducible pipelines. Experienced in supporting researchers and students with data analysis.
+
+projects:
+  - Empirical testing of imputation accuracy in crossbreed bovine species
+  - Discovery of structural variants in bovine species using long-read sequencing
+
+funding:
+  - funder: Example National Science Foundation
+    title: Example grant title
+    role: Co-PI
+    value: 55,000 AUD
+
+references: Available on request.

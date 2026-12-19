@@ -1,0 +1,53 @@
+# Test fixture: fake data only.
+name: Example Person
+site: https://example.com/
+email: your.name@example.com
+phone: "+61 400 000 000"
+affiliation: Example Institute
+highlight_name: "T. V. Nguyen"
+variant: full
+sections: [education, experience, publications, conferences, awards, skills]
+
+summary: An example summary used only by the test suite.
+
+education:
+  - org: Example University
+    place: Example City
+    role: Doctor of Philosophy (PhD); Example Studies
+    dates: 2016 – 2019
+    bullets:
+      - Example thesis title
+      - Example GPA note
+
+experience:
+  - org: Example Institute
+    place: Example City
+    role: Research Scientist
+    dates: 2020 – Now
+    bullets:
+      - First example bullet
+      - Second example bullet
+
+conferences:
+  - name: Example Conference 2025
+    place: Example City
+    date: Jan 2025
+    role: Speaker
+
+awards:
+  - Example award, Example University, 2019
+
+skills:
+  - label: Example skill
+    text: Example details
+
+projects:
+  - Example project
+
+funding:
+  - funder: Example Foundation
+    title: Example grant title
+    role: Co-PI
+    value: 55,000 AUD
+
+references: Available on request.
